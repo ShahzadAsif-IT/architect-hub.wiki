@@ -1,4 +1,5 @@
-# Architect Hub - Home to the curiosity and learning portal 🧑‍💻 🌨️❄️ 🧑‍🏫 
+# Architect Hub - Home to the curiosity and learning portal 
+🧑‍💻 🌨️❄️ 🧑‍🏫 
 Personal hub - includes posts, code, POCs, and ongoing thought works
 
 # About Me
