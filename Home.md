@@ -14,6 +14,8 @@ A passionate software engineer and solutions architect experienced in full-stack
 <a href="https://www.credly.com/badges/1c47bdea-890d-4993-a050-f65bae97e971/public_url"><img width="114" height="114" alt="AWS Certified Machine Learning - Specialty" src="https://github.com/user-attachments/assets/6a0c73f2-16ce-4e04-b4c9-54423e1e19a5" /></a>
 <a href="https://www.credly.com/badges/3fa91e42-4b4c-4c2a-8bfc-0c6be054f5a0/public_url"><img width="114" height="114" alt="AWS Certified Solutions Architect - Associate" src="https://github.com/user-attachments/assets/e172353a-ca08-4d53-93f5-e983a5973c8a" /></a>
 <a href="https://www.credly.com/badges/08567807-5992-408b-b12e-48cce9ac98a0/public_url"><img width="114" height="114" alt="Project Management Professional (PMP)" src="https://github.com/user-attachments/assets/4af21f37-d39f-423f-a521-3000d03605e1" /></a>
+<a href="https://www.coursera.org/account/accomplishments/certificate/27S7YSUXTKWZ">Generative AI with Large Language Models - DeepLearning.AI</a>
+<a href="https://www.coursera.org/account/accomplishments/certificate/WL0O8VFRYECT">Retrieval Augmented Generation (RAG)</a>
 </div>
 
 # Interesting Projects
